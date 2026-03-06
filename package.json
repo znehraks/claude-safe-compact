@@ -1,0 +1,31 @@
+{
+  "name": "claude-auto-handoff",
+  "version": "1.0.0",
+  "description": "Prevent context loss during Claude Code compact. Saves conversation context before compact and restores it after.",
+  "bin": {
+    "claude-auto-handoff": "./bin/cli.js",
+    "auto-handoff": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "hooks/",
+    "README.md"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "compact",
+    "context",
+    "hooks",
+    "auto-handoff"
+  ],
+  "author": "znehraks",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/znehraks/claude-safe-compact"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
